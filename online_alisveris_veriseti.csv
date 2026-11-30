@@ -1,0 +1,321 @@
+﻿Siparis_No,Ceyrek,Bolge,Musteri_Tipi,Kategori,Musteri_Yasi,Ziyaret_Suresi_Dk,Indirim_Orani,Adet,Sepet_Tutari_TL,Kar_Marji_Yuzde,Teslimat_Suresi_Gun,Memnuniyet_Puani
+S0001,Q4,İç Anadolu,Bireysel,Elektronik,50.0,,12.0,2,1682.0,31.1,7.7,3.2
+S0002,Q2,İç Anadolu,Bireysel,Oyuncak,50.0,7.9,10.6,4,333.0,27.9,6.9,3.4
+S0003,Q4,İç Anadolu,Kurumsal,Ev & Yaşam,53.0,11.2,15.0,8,1237.0,21.5,4.9,4.2
+S0004,Q4,İç Anadolu,Bireysel,Elektronik,24.0,5.5,14.0,2,311.0,23.8,3.1,4.5
+S0005,Q4,İç Anadolu,Bireysel,Gıda,57.0,19.2,26.4,3,545.0,9.7,9.3,3.5
+S0006,Q1,Marmara,Kurumsal,Giyim,22.0,13.9,22.0,5,1139.0,20.6,3.0,3.8
+S0007,Q2,Akdeniz,Bireysel,Ev & Yaşam,20.0,7.8,4.6,2,464.0,35.1,8.0,3.7
+S0008,Q4,Marmara,Kurumsal,Kozmetik,48.0,12.5,15.4,11,1218.0,25.7,4.1,3.5
+S0009,Q3,Akdeniz,Bireysel,Elektronik,29.0,,6.0,4,716.0,38.1,3.7,4.4
+S0010,Q2,Marmara,Kurumsal,Giyim,20.0,17.9,11.7,6,1149.0,30.0,4.6,3.9
+S0011,Q2,Ege,Bireysel,Gıda,57.0,7.4,5.6,2,446.0,32.1,,4.1
+S0012,Q2,Marmara,Bireysel,Giyim,43.0,17.0,7.9,2,564.0,32.8,2.0,3.7
+S0013,Q1,Marmara,Kurumsal,Giyim,25.0,9.6,14.6,5,827.0,23.4,14.0,
+S0014,Q1,Akdeniz,Bireysel,Oyuncak,27.0,9.6,6.3,1,347.0,29.6,7.5,3.1
+S0015,Q4,Marmara,Bireysel,Oyuncak,23.0,11.6,7.9,1,664.0,33.7,3.1,3.7
+S0016,Q2,Marmara,Bireysel,Gıda,57.0,10.7,12.5,2,468.0,28.3,8.5,2.9
+S0017,Q1,Ege,Kurumsal,Oyuncak,55.0,26.7,28.2,8,1271.0,13.2,4.3,4.0
+S0018,Q3,Marmara,Bireysel,Ev & Yaşam,25.0,4.7,5.5,2,261.0,29.5,2.2,4.7
+S0019,Q2,Marmara,Bireysel,Gıda,26.0,3.5,27.9,2,228.0,15.1,3.0,3.9
+S0020,Q1,Marmara,Kurumsal,Giyim,34.0,8.0,14.2,6,685.0,24.3,4.5,4.9
+S0021,Q1,Ege,Bireysel,Giyim,30.0,10.1,11.9,1,353.0,31.6,5.5,4.5
+S0022,Q3,Marmara,Bireysel,Gıda,41.0,23.6,25.4,4,604.0,17.3,1.3,5.0
+S0023,Q3,Marmara,Kurumsal,Giyim,48.0,9.4,18.7,7,743.0,,3.5,4.2
+S0024,Q4,Akdeniz,Kurumsal,Gıda,53.0,,3.9,6,1806.0,34.5,3.5,4.4
+S0025,Q1,Ege,Bireysel,Kozmetik,30.0,,16.5,1,380.0,23.0,3.3,4.7
+S0026,Q3,Ege,Bireysel,Oyuncak,57.0,13.2,20.3,1,347.0,15.6,2.0,4.4
+S0027,Q2,Ege,Kurumsal,Gıda,29.0,21.5,5.6,8,1392.0,29.9,5.3,3.2
+S0028,Q3,Akdeniz,Bireysel,Elektronik,30.0,16.4,29.3,4,733.0,14.1,5.5,4.3
+S0029,Q4,İç Anadolu,Bireysel,Giyim,48.0,16.0,1.3,3,725.0,34.7,9.7,3.4
+S0030,Q4,Ege,Kurumsal,Elektronik,29.0,3.5,8.8,8,503.0,24.9,3.3,3.7
+S0031,Q4,İç Anadolu,Bireysel,Ev & Yaşam,24.0,8.9,10.9,2,1092.0,30.4,4.0,3.8
+S0032,Q4,Akdeniz,Kurumsal,Elektronik,22.0,13.8,24.6,9,2220.0,22.8,4.2,4.0
+S0033,Q2,İç Anadolu,Kurumsal,Elektronik,29.0,5.6,17.9,6,-150.0,23.9,4.3,3.9
+S0034,Q3,Akdeniz,Kurumsal,Elektronik,44.0,11.8,20.4,4,1755.0,31.2,7.0,3.4
+S0035,Q4,İç Anadolu,Kurumsal,Kitap,19.0,8.5,7.3,4,1552.0,33.0,3.9,3.6
+S0036,Q4,Akdeniz,Bireysel,Giyim,28.0,7.9,10.2,4,299.0,26.6,4.1,4.2
+S0037,Q3,Marmara,Kurumsal,Giyim,27.0,14.4,17.6,8,1126.0,27.1,,5.0
+S0038,Q4,Marmara,Bireysel,Giyim,28.0,14.2,12.5,1,737.0,25.8,,3.6
+S0039,Q4,Akdeniz,Bireysel,Elektronik,21.0,21.0,20.6,4,1561.0,25.7,4.0,5.0
+S0040,Q2,Marmara,Bireysel,Elektronik,32.0,11.3,14.0,1,811.0,25.3,3.4,4.3
+S0041,Q2,Marmara,Bireysel,Spor,28.0,12.8,19.0,3,452.0,27.9,3.8,3.7
+S0042,Q2,Marmara,Kurumsal,Gıda,51.0,7.0,24.9,11,499.0,16.4,4.0,4.2
+S0043,Q4,Marmara,Kurumsal,Oyuncak,43.0,,10.3,12,1593.0,22.6,1.9,3.6
+S0044,Q3,Marmara,Bireysel,Giyim,25.0,7.6,25.8,1,249.0,9.9,1.2,4.3
+S0045,Q3,Akdeniz,Kurumsal,Elektronik,24.0,9.6,17.4,9,909.0,21.2,4.3,4.1
+S0046,Q3,İç Anadolu,Bireysel,Elektronik,42.0,15.8,7.5,1,863.0,25.2,10.9,2.0
+S0047,Q2,Akdeniz,Bireysel,Elektronik,38.0,11.1,18.8,4,441.0,19.8,,3.9
+S0048,Q4,Marmara,Kurumsal,Spor,37.0,9.5,13.1,5,627.0,25.2,4.7,3.3
+S0049,Q3,Ege,Bireysel,Giyim,34.0,18.7,11.0,1,578.0,29.9,3.0,4.6
+S0050,Q4,İç Anadolu,Kurumsal,Oyuncak,26.0,8.0,12.9,5,1788.0,26.7,3.3,3.1
+S0051,Q2,Marmara,Bireysel,Giyim,28.0,9.0,24.1,2,457.0,19.3,5.1,4.5
+S0052,Q4,İç Anadolu,Bireysel,Elektronik,40.0,14.1,17.4,2,1259.0,23.7,4.4,4.7
+S0053,Q2,İç Anadolu,Bireysel,Giyim,50.0,20.2,19.9,1,885.0,22.0,,4.1
+S0054,Q2,Ege,Bireysel,Elektronik,25.0,10.2,3.5,4,562.0,34.0,3.7,3.8
+S0055,Q4,Marmara,Bireysel,Ev & Yaşam,47.0,6.8,2.7,1,748.0,35.4,8.5,3.6
+S0056,Q4,Ege,Bireysel,Spor,23.0,6.1,10.8,4,182.0,36.3,3.6,3.8
+S0057,Q4,İç Anadolu,Bireysel,Ev & Yaşam,25.0,13.5,30.7,3,748.0,18.4,10.2,2.1
+S0058,Q4,Akdeniz,Bireysel,Kozmetik,26.0,8.6,27.2,4,663.0,26.4,5.1,4.8
+S0059,Q4,Marmara,Bireysel,Giyim,58.0,7.5,11.7,2,462.0,25.4,8.1,2.9
+S0060,Q3,Marmara,Bireysel,Kozmetik,49.0,8.7,9.3,1,339.0,28.2,3.4,4.2
+S0061,Q2,Akdeniz,Kurumsal,Elektronik,40.0,8.2,7.7,6,910.0,31.2,5.9,3.0
+S0062,Q1,Akdeniz,Bireysel,Gıda,30.0,7.1,8.1,3,209.0,30.3,3.9,4.1
+S0063,Q2,Akdeniz,Bireysel,Elektronik,30.0,17.8,9.5,2,1033.0,22.8,3.5,4.7
+S0064,Q2,Akdeniz,Bireysel,Elektronik,35.0,12.2,7.4,3,808.0,32.9,7.4,3.7
+S0065,Q3,Marmara,Bireysel,Ev & Yaşam,26.0,20.0,5.9,2,663.0,27.1,3.6,3.9
+S0066,Q3,Marmara,Kurumsal,Ev & Yaşam,55.0,9.3,14.1,3,1256.0,22.5,8.1,2.5
+S0067,Q1,Ege,Bireysel,Ev & Yaşam,,5.5,11.8,4,346.0,34.2,2.6,4.3
+S0068,Q3,Marmara,Bireysel,Kozmetik,49.0,15.3,19.3,1,471.0,14.5,7.4,3.7
+S0069,Q4,Marmara,Bireysel,Gıda,55.0,9.9,5.6,2,722.0,24.1,45.0,2.3
+S0070,Q3,Akdeniz,Bireysel,Elektronik,40.0,14.9,18.1,1,488.0,24.0,6.0,3.4
+S0071,Q1,Marmara,Bireysel,Ev & Yaşam,49.0,9.0,11.2,3,386.0,19.7,2.8,3.4
+S0072,Q1,Marmara,Bireysel,Giyim,21.0,2.4,15.4,4,155.0,27.8,4.2,3.6
+S0073,Q1,Akdeniz,Bireysel,Giyim,29.0,27.6,6.3,4,721.0,33.4,4.0,4.0
+S0074,Q4,Akdeniz,Bireysel,Gıda,25.0,13.1,18.7,3,371.0,32.8,6.2,3.6
+S0075,Q4,İç Anadolu,Bireysel,Giyim,55.0,10.7,22.9,4,502.0,19.6,7.4,3.0
+S0076,Q2,Marmara,Kurumsal,Kitap,44.0,10.5,25.0,5,951.0,20.6,5.5,4.5
+S0077,Q4,Ege,Bireysel,Giyim,24.0,10.3,31.1,3,369.0,15.7,5.9,3.5
+S0078,Q4,Marmara,Bireysel,Kozmetik,30.0,10.7,14.1,3,693.0,28.8,3.3,3.9
+S0079,Q1,İç Anadolu,Bireysel,Giyim,25.0,15.4,8.7,4,522.0,28.6,4.7,3.7
+S0080,Q4,İç Anadolu,Bireysel,Gıda,43.0,11.7,14.2,3,403.0,30.5,7.5,3.6
+S0081,Q3,Ege,Bireysel,Giyim,30.0,6.8,3.6,3,275.0,38.3,3.9,3.6
+S0082,Q3,Akdeniz,Bireysel,Giyim,48.0,14.1,16.3,2,675.0,19.8,6.2,
+S0083,Q3,İç Anadolu,Kurumsal,Gıda,26.0,18.8,21.7,5,887.0,23.6,5.9,3.5
+S0084,Q4,Akdeniz,Bireysel,Giyim,48.0,12.6,21.6,4,540.0,24.8,6.7,3.1
+S0085,Q1,İç Anadolu,Bireysel,Gıda,31.0,3.9,7.5,3,172.0,27.3,3.3,4.9
+S0086,Q4,Ege,Bireysel,Kozmetik,23.0,5.0,2.5,4,520.0,35.0,9.4,3.2
+S0087,Q2,Marmara,Kurumsal,Ev & Yaşam,21.0,18.5,7.4,3,1782.0,35.5,3.3,3.7
+S0088,Q4,İç Anadolu,Bireysel,Elektronik,40.0,17.0,12.0,1,631.0,31.9,5.7,4.4
+S0089,Q2,Ege,Bireysel,Giyim,24.0,16.5,13.1,4,668.0,28.8,2.2,3.5
+S0090,Q2,Marmara,Bireysel,Ev & Yaşam,51.0,9.4,21.7,3,345.0,25.1,6.9,3.7
+S0091,Q1,Marmara,Bireysel,Ev & Yaşam,23.0,15.8,14.4,3,691.0,24.0,3.9,3.6
+S0092,Q3,İç Anadolu,Bireysel,Elektronik,18.0,10.8,5.8,3,578.0,28.9,6.7,4.1
+S0093,Q2,Marmara,Bireysel,Spor,19.0,33.0,7.6,3,1166.0,33.4,2.8,4.7
+S0094,Q2,İç Anadolu,Bireysel,Giyim,25.0,6.2,14.8,3,340.0,27.4,5.2,3.8
+S0095,Q4,Marmara,Bireysel,Elektronik,26.0,4.5,12.2,3,362.0,31.1,4.3,
+S0096,Q2,Marmara,Kurumsal,Elektronik,,18.0,18.3,4,1844.0,22.8,1.1,4.9
+S0097,Q4,Ege,Bireysel,Elektronik,23.0,11.8,31.4,2,828.0,22.5,6.2,3.7
+S0098,Q3,Ege,Kurumsal,Elektronik,28.0,25.3,30.9,12,2040.0,15.7,3.5,3.7
+S0099,Q1,İç Anadolu,Bireysel,Ev & Yaşam,23.0,2.0,11.5,4,126.0,26.0,7.1,3.3
+S0100,Q2,Akdeniz,Bireysel,Giyim,42.0,8.3,12.1,4,292.0,36.5,3.8,4.4
+S0101,Q1,İç Anadolu,Bireysel,Elektronik,27.0,3.8,6.9,4,334.0,26.9,6.1,2.9
+S0102,Q2,Marmara,Bireysel,Kitap,43.0,12.2,13.0,4,360.0,23.4,3.7,3.6
+S0103,Q4,İç Anadolu,Bireysel,Ev & Yaşam,34.0,13.5,16.2,4,911.0,19.9,4.4,3.6
+S0104,Q4,İç Anadolu,Kurumsal,Ev & Yaşam,23.0,19.0,14.8,5,939.0,23.6,5.0,4.0
+S0105,Q3,Akdeniz,Kurumsal,Gıda,22.0,13.1,9.6,3,741.0,30.8,5.1,3.6
+S0106,Q2,Ege,Kurumsal,Giyim,33.0,11.4,20.8,9,1213.0,22.7,6.6,3.9
+S0107,Q3,Marmara,Bireysel,Giyim,32.0,19.7,22.7,4,616.0,22.2,2.4,4.8
+S0108,Q3,Marmara,Bireysel,Kozmetik,42.0,19.1,4.9,4,562.0,27.8,3.5,3.8
+S0109,Q3,Marmara,Kurumsal,Giyim,26.0,3.4,7.1,8,712.0,31.5,5.8,3.7
+S0110,Q1,Akdeniz,Bireysel,Spor,53.0,8.7,31.2,4,286.0,15.0,4.5,3.8
+S0111,Q2,İç Anadolu,Bireysel,Elektronik,40.0,28.1,17.4,4,1315.0,21.0,7.3,3.6
+S0112,Q2,Ege,Kurumsal,Giyim,54.0,8.0,4.9,6,936.0,30.7,2.8,4.4
+S0113,Q4,İç Anadolu,Bireysel,Kozmetik,28.0,16.9,13.1,3,693.0,24.6,6.5,3.6
+S0114,Q3,Akdeniz,Bireysel,Kozmetik,20.0,6.9,10.0,2,300.0,34.4,6.9,3.2
+S0115,Q2,Marmara,Bireysel,Elektronik,30.0,8.0,23.4,2,378.0,21.0,2.2,4.0
+S0116,Q4,Akdeniz,Kurumsal,Giyim,49.0,13.3,13.9,9,1404.0,22.2,2.9,4.6
+S0117,Q3,Marmara,Kurumsal,Giyim,50.0,20.9,22.9,5,1478.0,25.6,3.3,5.0
+S0118,Q3,Ege,Bireysel,Giyim,25.0,18.6,25.1,2,624.0,21.3,4.0,4.4
+S0119,Q3,Akdeniz,Bireysel,Giyim,21.0,9.1,9.7,2,537.0,28.9,7.9,3.5
+S0120,Q2,Marmara,Bireysel,Giyim,52.0,10.5,5.2,2,648.0,27.3,4.5,4.5
+S0121,Q3,Akdeniz,Kurumsal,Giyim,48.0,4.0,11.9,9,682.0,30.4,4.1,3.3
+S0122,Q1,İç Anadolu,Bireysel,Gıda,31.0,10.6,10.8,2,355.0,21.9,9.6,3.7
+S0123,Q2,Marmara,Bireysel,Elektronik,42.0,11.4,12.8,3,880.0,22.5,10.1,3.4
+S0124,Q3,Ege,Kurumsal,Elektronik,30.0,11.1,3.7,6,1487.0,35.4,2.3,4.4
+S0125,Q4,İç Anadolu,Kurumsal,Elektronik,31.0,5.4,8.4,7,1483.0,30.1,3.7,3.5
+S0126,Q2,Marmara,Kurumsal,Kitap,46.0,18.6,7.6,5,1281.0,33.9,8.2,3.3
+S0127,Q3,Ege,Kurumsal,Elektronik,26.0,7.2,8.2,3,575.0,28.5,2.2,4.8
+S0128,Q3,Marmara,Bireysel,Giyim,33.0,10.3,12.3,3,547.0,28.5,3.9,3.8
+S0129,Q2,Ege,Bireysel,Elektronik,46.0,20.6,29.6,4,1206.0,22.9,1.8,4.6
+S0130,Q3,İç Anadolu,Kurumsal,Kozmetik,43.0,7.5,17.3,4,1187.0,25.4,5.9,3.8
+S0131,Q3,İç Anadolu,Kurumsal,Elektronik,29.0,3.7,24.8,9,1000.0,15.9,4.8,4.1
+S0132,Q1,Akdeniz,Bireysel,Elektronik,27.0,19.9,20.9,1,730.0,26.4,4.6,4.0
+S0133,Q1,Marmara,Bireysel,Ev & Yaşam,45.0,18.6,17.5,4,673.0,30.4,1.8,4.5
+S0134,Q2,Marmara,Bireysel,Elektronik,28.0,3.6,95.0,3,425.0,27.3,1.5,4.9
+S0135,Q2,Akdeniz,Kurumsal,Kozmetik,38.0,7.7,14.5,11,867.0,26.5,6.3,3.3
+S0136,Q3,Ege,Kurumsal,Kozmetik,37.0,11.4,6.0,5,872.0,25.9,7.4,3.8
+S0137,Q1,Akdeniz,Bireysel,Kozmetik,31.0,22.5,10.0,1,721.0,32.0,4.8,4.1
+S0138,Q4,İç Anadolu,Bireysel,Kozmetik,,17.0,7.5,1,676.0,25.6,4.5,3.5
+S0139,Q2,Marmara,Bireysel,Giyim,40.0,7.6,18.2,2,477.0,17.8,4.3,3.8
+S0140,Q3,Marmara,Bireysel,Elektronik,31.0,9.6,3.6,2,505.0,33.1,5.0,4.4
+S0141,Q2,Marmara,Bireysel,Ev & Yaşam,52.0,12.5,19.1,1,508.0,25.7,3.5,3.5
+S0142,Q1,Marmara,Bireysel,Elektronik,47.0,17.9,8.4,2,708.0,25.7,1.4,3.9
+S0143,Q4,İç Anadolu,Kurumsal,Spor,49.0,18.2,16.1,3,2146.0,25.4,4.0,4.1
+S0144,Q2,Akdeniz,Kurumsal,Elektronik,,13.4,17.2,10,1691.0,19.9,12.7,2.3
+S0145,Q2,Marmara,Kurumsal,Spor,25.0,36.3,19.1,12,2374.0,27.3,3.0,4.2
+S0146,Q1,Marmara,Kurumsal,Elektronik,51.0,25.9,19.2,12,2448.0,20.4,4.5,3.5
+S0147,Q3,Marmara,Kurumsal,Ev & Yaşam,25.0,6.3,10.9,12,945.0,33.3,1.4,3.9
+S0148,Q4,Marmara,Bireysel,Kitap,48.0,18.0,6.7,2,694.0,24.5,3.1,4.3
+S0149,Q4,Akdeniz,Bireysel,Giyim,62.0,9.7,12.8,3,511.0,26.1,6.9,3.7
+S0150,Q1,Ege,Bireysel,Giyim,52.0,16.6,20.4,3,589.0,22.7,10.0,2.4
+S0151,Q3,Marmara,Bireysel,Gıda,25.0,13.7,25.1,3,431.0,19.2,1.6,4.8
+S0152,Q4,İç Anadolu,Bireysel,Giyim,24.0,2.0,9.9,1,325.0,,6.4,3.6
+S0153,Q3,Marmara,Bireysel,Gıda,30.0,11.4,14.3,1,288.0,21.8,3.4,4.4
+S0154,Q3,İç Anadolu,Bireysel,Oyuncak,52.0,4.8,12.0,2,303.0,27.9,5.7,3.7
+S0155,Q1,İç Anadolu,Bireysel,Oyuncak,26.0,17.2,16.8,1,532.0,25.2,3.9,4.2
+S0156,Q2,İç Anadolu,Bireysel,Giyim,20.0,6.7,23.5,1,235.0,21.4,4.4,4.3
+S0157,Q3,Ege,Kurumsal,Ev & Yaşam,28.0,5.2,26.9,6,1416.0,19.0,1.9,4.3
+S0158,Q3,Ege,Bireysel,Gıda,28.0,19.7,22.6,2,550.0,20.0,7.3,3.0
+S0159,Q4,Marmara,Bireysel,Ev & Yaşam,46.0,5.8,10.7,2,40.0,28.8,9.6,2.4
+S0160,Q2,Akdeniz,Kurumsal,Giyim,45.0,15.5,27.6,6,1191.0,20.2,3.2,4.6
+S0161,Q2,Akdeniz,Kurumsal,Elektronik,53.0,8.7,5.3,11,1406.0,29.7,4.7,3.1
+S0162,Q3,Akdeniz,Bireysel,Gıda,52.0,10.4,19.1,1,423.0,25.3,4.5,4.9
+S0163,Q1,İç Anadolu,Bireysel,Ev & Yaşam,29.0,4.0,8.3,1,380.0,22.5,9.8,3.6
+S0164,Q1,Akdeniz,Bireysel,Kozmetik,44.0,19.4,7.7,1,556.0,38.7,4.9,4.6
+S0165,Q2,İç Anadolu,Kurumsal,Giyim,36.0,16.2,16.0,7,897.0,25.7,8.2,3.6
+S0166,Q4,Ege,Bireysel,Ev & Yaşam,20.0,11.1,16.8,4,1030.0,22.3,3.3,4.2
+S0167,Q3,Ege,Bireysel,Giyim,27.0,11.3,21.1,3,400.0,25.4,4.8,4.5
+S0168,Q4,Ege,Bireysel,Spor,27.0,10.6,7.2,2,499.0,27.2,3.3,4.2
+S0169,Q2,İç Anadolu,Bireysel,Kitap,44.0,14.4,14.7,2,392.0,28.3,5.9,4.1
+S0170,Q2,Akdeniz,Bireysel,Ev & Yaşam,30.0,17.0,13.6,2,932.0,30.5,10.3,3.3
+S0171,Q1,Akdeniz,Bireysel,Giyim,57.0,9.9,16.3,2,341.0,28.0,4.2,4.5
+S0172,Q4,Marmara,Bireysel,Oyuncak,26.0,23.8,0.6,1,1269.0,31.3,6.6,2.3
+S0173,Q2,Marmara,Bireysel,Ev & Yaşam,24.0,6.5,8.0,4,502.0,33.2,3.1,
+S0174,Q1,Akdeniz,Bireysel,Elektronik,31.0,9.1,13.5,2,580.0,31.5,3.7,3.7
+S0175,Q4,Akdeniz,Bireysel,Giyim,41.0,7.0,19.7,2,444.0,24.5,6.5,3.5
+S0176,Q2,İç Anadolu,Bireysel,Kozmetik,23.0,16.3,13.6,4,589.0,22.1,6.9,2.9
+S0177,Q1,Akdeniz,Bireysel,Giyim,27.0,9.6,24.9,4,454.0,20.5,2.4,4.3
+S0178,Q2,Marmara,Bireysel,Giyim,50.0,12.3,17.4,2,476.0,20.9,4.7,3.8
+S0179,Q2,İç Anadolu,Kurumsal,Gıda,34.0,3.6,21.8,9,521.0,21.0,4.6,4.3
+S0180,Q1,Marmara,Bireysel,Gıda,28.0,8.2,10.2,4,231.0,24.1,5.1,3.8
+S0181,Q4,Marmara,Bireysel,Kozmetik,53.0,16.7,15.8,4,1051.0,23.7,7.0,3.1
+S0182,Q3,İç Anadolu,Kurumsal,Gıda,58.0,8.4,4.4,5,704.0,26.1,6.4,3.2
+S0183,Q3,Akdeniz,Bireysel,Giyim,25.0,14.6,17.7,4,615.0,17.3,5.8,3.9
+S0184,Q3,Ege,Bireysel,Gıda,29.0,35.2,23.9,1,891.0,24.1,1.6,4.2
+S0185,Q4,İç Anadolu,Bireysel,Giyim,32.0,12.5,19.7,4,494.0,17.8,5.3,4.0
+S0186,Q1,Ege,Kurumsal,Gıda,24.0,4.9,10.7,6,341.0,30.7,3.2,3.4
+S0187,Q3,Ege,Kurumsal,Elektronik,48.0,11.2,18.5,10,1212.0,25.0,4.3,3.7
+S0188,Q4,Marmara,Bireysel,Gıda,25.0,12.6,16.6,4,454.0,29.0,4.9,7.5
+S0189,Q3,Ege,Kurumsal,Gıda,35.0,17.1,25.7,4,988.0,19.5,4.5,
+S0190,Q4,İç Anadolu,Bireysel,Gıda,30.0,24.7,24.0,1,1172.0,26.0,7.4,3.6
+S0191,Q2,Marmara,Kurumsal,Elektronik,28.0,7.5,3.7,9,1116.0,35.4,6.7,4.2
+S0192,Q1,Marmara,Kurumsal,Gıda,56.0,4.3,3.5,10,523.0,32.9,8.3,3.0
+S0193,Q1,Ege,Bireysel,Elektronik,23.0,10.7,21.3,2,405.0,22.0,6.1,3.5
+S0194,Q3,Marmara,Bireysel,Giyim,23.0,15.4,12.0,3,584.0,30.5,10.5,3.7
+S0195,Q2,Ege,Kurumsal,Giyim,29.0,8.7,16.1,8,1174.0,27.6,5.1,3.4
+S0196,Q2,Ege,Kurumsal,Elektronik,25.0,12.4,19.7,8,1827.0,17.2,2.1,3.6
+S0197,Q4,Marmara,Kurumsal,Ev & Yaşam,26.0,5.9,6.2,5,1473.0,31.8,2.1,4.4
+S0198,Q1,Ege,Bireysel,Gıda,19.0,9.1,11.0,3,275.0,29.0,6.6,3.6
+S0199,Q1,Marmara,Kurumsal,Elektronik,27.0,11.0,24.0,7,916.0,17.5,1.8,4.1
+S0200,Q1,Ege,Kurumsal,Gıda,56.0,5.4,8.6,4,568.0,32.3,5.6,4.8
+S0201,Q2,İç Anadolu,Bireysel,Giyim,26.0,2.0,0.5,1,266.0,35.4,14.0,2.7
+S0202,Q2,Ege,Bireysel,Gıda,32.0,6.7,9.8,1,331.0,35.9,3.0,3.8
+S0203,Q3,Marmara,Kurumsal,Kitap,60.0,20.7,31.9,9,1385.0,12.8,1.7,4.5
+S0204,Q1,Marmara,Bireysel,Elektronik,26.0,16.3,12.0,2,709.0,27.1,60.0,4.3
+S0205,Q4,Marmara,Bireysel,Kozmetik,31.0,8.3,10.8,1,690.0,26.6,6.2,3.8
+S0206,Q4,Marmara,Bireysel,Kitap,50.0,17.8,28.2,2,811.0,20.2,9.2,2.1
+S0207,Q3,Marmara,Bireysel,Spor,23.0,20.6,15.9,1,720.0,,3.3,4.1
+S0208,Q3,Akdeniz,Bireysel,Ev & Yaşam,32.0,16.6,32.2,2,751.0,12.8,5.3,3.3
+S0209,Q4,Akdeniz,Bireysel,Gıda,27.0,20.8,9.4,1,799.0,25.3,3.1,3.8
+S0210,Q1,Ege,Kurumsal,Kozmetik,54.0,11.4,10.1,3,928.0,28.5,1.7,4.9
+S0211,Q4,Marmara,Bireysel,Elektronik,32.0,12.8,34.5,2,785.0,16.6,1.9,5.0
+S0212,Q4,Marmara,Bireysel,Elektronik,53.0,9.8,32.8,2,1038.0,,8.0,4.3
+S0213,Q1,Ege,Kurumsal,Ev & Yaşam,48.0,21.2,16.3,5,1730.0,27.1,3.4,3.9
+S0214,Q4,Marmara,Bireysel,Gıda,51.0,6.9,9.9,1,412.0,26.5,2.6,4.4
+S0215,Q2,Ege,Bireysel,Elektronik,45.0,10.7,9.8,1,373.0,23.0,4.6,
+S0216,Q1,Marmara,Bireysel,Giyim,52.0,13.1,5.9,4,536.0,27.2,1.8,5.0
+S0217,Q1,Akdeniz,Bireysel,Ev & Yaşam,26.0,14.0,11.7,3,593.0,29.0,5.3,3.3
+S0218,Q4,Ege,Bireysel,Kitap,58.0,10.2,18.3,4,672.0,21.6,5.7,3.7
+S0219,Q4,Ege,Bireysel,Kozmetik,60.0,12.7,4.3,4,814.0,29.6,4.7,3.9
+S0220,Q4,Marmara,Bireysel,Elektronik,28.0,14.8,6.1,4,1150.0,31.4,2.7,3.3
+S0221,Q3,Ege,Bireysel,Giyim,44.0,9.8,8.5,4,448.0,30.8,9.5,2.6
+S0222,Q2,Marmara,Bireysel,Gıda,36.0,15.8,11.8,1,499.0,33.5,2.6,4.6
+S0223,Q3,Akdeniz,Bireysel,Gıda,54.0,16.8,11.5,4,62000.0,30.6,7.8,2.9
+S0224,Q1,Akdeniz,Kurumsal,Gıda,22.0,6.1,30.1,12,673.0,16.1,5.8,3.5
+S0225,Q1,Marmara,Bireysel,Giyim,26.0,14.9,17.8,3,661.0,26.6,4.1,3.9
+S0226,Q4,Akdeniz,Bireysel,Kitap,34.0,12.1,16.7,2,613.0,17.6,5.4,
+S0227,Q3,Akdeniz,Bireysel,Elektronik,50.0,11.8,11.0,3,718.0,35.1,4.5,3.9
+S0228,Q4,Ege,Bireysel,Ev & Yaşam,26.0,9.3,2.9,4,681.0,32.8,7.1,3.4
+S0229,Q1,İç Anadolu,Bireysel,Gıda,24.0,13.5,28.1,4,334.0,17.8,13.9,2.5
+S0230,Q3,Marmara,Bireysel,Ev & Yaşam,30.0,9.3,4.3,3,503.0,28.4,3.5,5.0
+S0231,Q3,İç Anadolu,Bireysel,Giyim,56.0,26.6,10.7,3,919.0,29.7,4.9,5.0
+S0232,Q2,Marmara,Bireysel,Giyim,41.0,10.2,18.5,4,457.0,25.5,2.3,4.8
+S0233,Q2,İç Anadolu,Bireysel,Elektronik,28.0,14.3,9.2,4,877.0,30.0,5.6,3.6
+S0234,Q4,Akdeniz,Kurumsal,Elektronik,48.0,16.8,8.3,12,2565.0,28.7,2.4,4.9
+S0235,Q1,Ege,Bireysel,Elektronik,55.0,25.6,13.8,1,979.0,32.1,5.0,4.5
+S0236,Q2,Marmara,Bireysel,Elektronik,27.0,12.3,18.8,1,747.0,19.9,5.9,3.3
+S0237,Q3,İç Anadolu,Bireysel,Gıda,33.0,12.7,27.6,4,286.0,22.2,3.4,3.6
+S0238,Q4,Marmara,Bireysel,Giyim,26.0,27.4,25.9,2,1196.0,,3.9,4.2
+S0239,Q3,Marmara,Bireysel,Gıda,50.0,8.2,37.4,3,299.0,11.0,6.3,4.3
+S0240,Q3,Ege,Bireysel,Elektronik,54.0,12.5,18.4,2,648.0,22.2,4.9,3.9
+S0241,Q1,Ege,Bireysel,Spor,47.0,5.1,16.3,3,233.0,24.7,,2.8
+S0242,Q1,Marmara,Bireysel,Kozmetik,28.0,31.7,13.2,2,876.0,28.6,2.9,5.0
+S0243,Q1,Marmara,Bireysel,Elektronik,46.0,13.0,19.7,4,590.0,26.5,3.3,3.8
+S0244,Q4,Akdeniz,Bireysel,Elektronik,23.0,9.1,22.5,2,936.0,24.6,5.3,4.0
+S0245,Q1,Marmara,Bireysel,Giyim,38.0,15.1,8.2,2,584.0,28.7,1.6,4.6
+S0246,Q1,Ege,Kurumsal,Giyim,50.0,12.8,11.6,3,922.0,33.9,3.4,4.8
+S0247,Q2,Marmara,Kurumsal,Gıda,47.0,10.5,12.8,5,635.0,30.7,5.6,3.5
+S0248,Q2,İç Anadolu,Bireysel,Ev & Yaşam,24.0,7.2,6.6,4,315.0,30.2,6.8,2.8
+S0249,Q1,Akdeniz,Bireysel,Oyuncak,30.0,380.0,7.0,3,180.0,29.6,2.3,4.2
+S0250,Q4,Marmara,Bireysel,Gıda,29.0,12.5,19.7,2,282.0,27.7,,4.3
+S0251,Q3,Marmara,Bireysel,Elektronik,52.0,6.3,15.0,1,500.0,25.4,4.5,4.1
+S0252,Q4,Marmara,Kurumsal,Giyim,48.0,20.9,35.2,11,2617.0,13.0,5.3,4.0
+S0253,Q3,Marmara,Bireysel,Giyim,26.0,9.5,21.7,1,313.0,24.7,3.5,4.7
+S0254,Q3,Marmara,Kurumsal,Ev & Yaşam,47.0,12.7,13.7,12,1367.0,31.1,7.8,3.3
+S0255,Q4,Akdeniz,Kurumsal,Elektronik,49.0,15.8,34.4,12,1978.0,19.1,6.9,3.6
+S0256,Q1,Akdeniz,Bireysel,Elektronik,26.0,14.5,5.9,2,722.0,30.3,2.6,3.4
+S0257,Q3,Marmara,Bireysel,Gıda,32.0,20.4,13.0,4,587.0,27.8,3.0,4.4
+S0258,Q2,Ege,Bireysel,Giyim,34.0,21.7,14.2,2,895.0,29.5,3.3,4.6
+S0259,Q1,Marmara,Bireysel,Ev & Yaşam,30.0,6.8,9.7,1,476.0,28.9,4.0,4.5
+S0260,Q3,Marmara,Bireysel,Kozmetik,32.0,15.8,18.1,3,482.0,27.4,3.3,3.4
+S0261,Q3,İç Anadolu,Bireysel,Giyim,31.0,5.5,12.7,1,279.0,24.7,14.0,2.7
+S0262,Q2,Marmara,Bireysel,Kitap,22.0,6.9,14.7,1,382.0,26.5,1.4,5.0
+S0263,Q4,Marmara,Bireysel,Oyuncak,29.0,6.5,13.7,2,296.0,24.9,4.1,4.3
+S0264,Q3,Marmara,Kurumsal,Gıda,21.0,25.4,5.7,11,1531.0,34.5,4.0,4.4
+S0265,Q3,İç Anadolu,Bireysel,Ev & Yaşam,32.0,22.4,5.4,4,900.0,36.0,4.8,4.1
+S0266,Q4,Ege,Bireysel,Gıda,38.0,10.2,6.6,1,509.0,32.2,7.3,3.4
+S0267,Q3,Marmara,Kurumsal,Elektronik,22.0,,11.2,6,2657.0,35.7,2.1,4.4
+S0268,Q1,Marmara,Bireysel,Kitap,44.0,6.4,5.1,4,190.0,33.7,4.3,3.5
+S0269,Q4,İç Anadolu,Kurumsal,Gıda,25.0,19.9,10.8,5,2034.0,33.9,3.6,5.0
+S0270,Q4,Ege,Kurumsal,Giyim,46.0,13.0,9.7,5,1447.0,26.7,8.2,2.7
+S0271,Q3,Marmara,Bireysel,Gıda,31.0,9.9,16.9,3,285.0,24.7,3.7,4.0
+S0272,Q3,Marmara,Bireysel,Spor,55.0,7.6,6.9,3,429.0,27.9,1.9,4.6
+S0273,Q3,Marmara,Bireysel,Gıda,28.0,5.8,3.4,2,317.0,31.5,5.9,4.1
+S0274,Q3,İç Anadolu,Kurumsal,Gıda,30.0,15.2,25.2,10,874.0,21.5,5.6,5.0
+S0275,Q4,Marmara,Kurumsal,Kozmetik,47.0,13.9,18.8,5,2656.0,25.7,8.2,2.8
+S0276,Q2,Marmara,Kurumsal,Elektronik,29.0,6.0,5.8,12,1021.0,32.9,5.3,4.3
+S0277,Q3,Marmara,Bireysel,Oyuncak,54.0,10.8,8.9,1,445.0,28.7,3.4,4.0
+S0278,Q1,Marmara,Bireysel,Ev & Yaşam,27.0,7.4,17.7,1,302.0,21.8,6.2,4.2
+S0279,Q3,Ege,Kurumsal,Spor,39.0,8.7,1.8,10,993.0,27.9,2.7,4.4
+S0280,Q1,Ege,Kurumsal,Gıda,27.0,5.3,6.3,9,361.0,32.8,11.7,2.2
+S0281,Q1,Marmara,Kurumsal,Kozmetik,29.0,21.5,13.7,3,1075.0,24.6,2.1,4.4
+S0282,Q1,Marmara,Kurumsal,Ev & Yaşam,51.0,15.0,14.1,6,1223.0,28.4,4.0,3.4
+S0283,Q2,İç Anadolu,Bireysel,Oyuncak,44.0,6.7,27.4,4,328.0,23.5,10.4,3.5
+S0284,Q4,İç Anadolu,Bireysel,Gıda,27.0,20.1,10.3,2,977.0,25.1,3.0,4.0
+S0285,Q1,İç Anadolu,Bireysel,Giyim,31.0,9.1,31.6,4,352.0,16.2,3.1,3.1
+S0286,Q1,Ege,Bireysel,Kozmetik,52.0,5.1,7.6,2,194.0,36.1,1.8,4.7
+S0287,Q1,Ege,Kurumsal,Kitap,32.0,8.3,29.0,3,591.0,24.7,10.2,2.8
+S0288,Q1,İç Anadolu,Bireysel,Gıda,24.0,11.8,24.4,3,355.0,18.0,5.4,3.6
+S0289,Q3,Ege,Bireysel,Kozmetik,46.0,16.4,35.0,4,407.0,17.8,5.3,4.1
+S0290,Q4,Marmara,Bireysel,Ev & Yaşam,59.0,17.9,22.3,1,48500.0,17.9,8.4,3.2
+S0291,Q4,İç Anadolu,Bireysel,Kozmetik,32.0,12.6,36.6,4,684.0,18.4,5.9,4.0
+S0292,Q3,Akdeniz,Bireysel,Gıda,31.0,11.9,13.1,2,313.0,25.2,3.5,4.0
+S0293,Q3,Akdeniz,Bireysel,Giyim,31.0,12.7,15.4,4,516.0,27.9,4.4,4.6
+S0294,Q2,Ege,Bireysel,Kitap,24.0,9.7,31.5,2,353.0,18.0,12.4,2.4
+S0295,Q2,Ege,Bireysel,Kozmetik,62.0,6.0,14.9,4,254.0,26.3,4.4,4.4
+S0296,Q2,İç Anadolu,Bireysel,Spor,46.0,18.2,26.9,2,637.0,22.0,3.5,4.5
+S0297,Q3,Marmara,Kurumsal,Gıda,27.0,52.4,26.3,9,2379.0,21.4,3.2,5.0
+S0298,Q4,Marmara,Bireysel,Giyim,52.0,13.6,2.3,4,682.0,31.4,2.7,4.2
+S0299,Q1,Marmara,Bireysel,Gıda,47.0,14.6,15.1,1,416.0,25.1,4.0,3.8
+S0300,Q3,Marmara,Bireysel,Ev & Yaşam,21.0,21.2,6.9,1,1012.0,34.8,7.2,2.5
+S0301,Q1,Ege,Bireysel,Elektronik,18.0,14.0,5.3,3,748.0,21.9,7.4,3.2
+S0302,Q4,Ege,Kurumsal,Giyim,55.0,15.2,27.0,11,1220.0,19.7,5.6,4.2
+S0303,Q2,Marmara,Kurumsal,Elektronik,52.0,21.8,17.1,12,2003.0,26.1,2.9,4.4
+S0304,Q2,Marmara,Bireysel,Kitap,25.0,7.8,13.6,4,337.0,27.3,3.8,4.4
+S0305,Q2,Marmara,Kurumsal,Kitap,34.0,8.9,16.8,12,747.0,22.5,5.2,3.9
+S0306,Q2,Marmara,Bireysel,Gıda,56.0,4.8,16.1,1,345.0,31.6,1.4,4.2
+S0307,Q2,İç Anadolu,Bireysel,Kozmetik,28.0,12.8,19.7,1,599.0,22.2,8.3,3.4
+S0308,Q4,İç Anadolu,Kurumsal,Kitap,35.0,3.8,16.5,11,372.0,28.6,3.1,4.3
+S0309,Q2,İç Anadolu,Bireysel,Elektronik,28.0,6.9,11.6,4,305.0,28.3,7.8,3.1
+S0310,Q3,Marmara,Bireysel,Elektronik,44.0,8.6,15.3,4,448.0,28.1,2.6,4.4
+S0311,Q1,Marmara,Bireysel,Giyim,52.0,20.2,4.2,3,592.0,31.0,3.5,4.2
+S0312,Q4,Ege,Bireysel,Elektronik,22.0,4.3,8.8,2,204.0,33.2,,3.3
+S0313,Q4,Ege,Bireysel,Gıda,51.0,6.4,17.5,1,40.0,22.0,2.9,3.4
+S0314,Q1,Marmara,Kurumsal,Oyuncak,49.0,16.7,14.5,4,835.0,29.1,2.5,3.8
+S0315,Q4,Akdeniz,Bireysel,Elektronik,39.0,8.7,12.9,4,548.0,29.2,5.9,4.3
+S0316,Q2,Marmara,Kurumsal,Elektronik,21.0,31.3,14.2,12,2423.0,27.4,3.5,4.2
+S0317,Q1,İç Anadolu,Bireysel,Giyim,30.0,7.0,4.2,1,345.0,30.1,4.7,4.9
+S0318,Q2,Ege,Kurumsal,Elektronik,25.0,11.2,8.4,8,1459.0,28.0,1.9,4.4
+S0319,Q4,Akdeniz,Bireysel,Gıda,53.0,8.8,19.4,1,303.0,14.3,5.7,4.3
+S0320,Q4,Marmara,Bireysel,Spor,47.0,16.0,28.3,3,1029.0,19.7,10.8,2.8
